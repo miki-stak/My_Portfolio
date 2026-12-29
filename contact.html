@@ -1,0 +1,226 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Contact Mikiyas Asrat through his personal portfolio website.">
+    <link rel="stylesheet" href="styl.css">
+     <script src="script.js" defer></script>
+
+    <title>Contact | Mikiyas</title>
+    
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <div class="header-container">
+
+            <a href="indexx.html" class="logo">MIKIYAS</a>
+
+            <button class="menu-toggle"
+                data-menu-toggle
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="primary-navigation">
+                ☰
+            </button>
+
+            <nav class="navigation" id="primary-navigation">
+
+                <ul class="navigation-list">
+                    <li><a href="indexx.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html">Projects</a></li>
+                    <li><a href="contact.html" aria-current="page">Contact</a></li>
+                </ul>
+
+            </nav>
+
+            <button class="theme-toggle" data-theme-toggle
+                aria-label="Switch to dark theme">
+                ☾
+            </button>
+
+        </div>
+
+    </header>
+
+    <main class="contact-main">
+
+        <section class="contact-heading">
+
+            <p class="section-label">GET IN TOUCH</p>
+
+            <h1>Contact Me</h1>
+
+            <p>
+                Have a question, suggestion, or want to connect?
+                Feel free to send me a message.
+            </p>
+
+        </section>
+
+        <section class="contact-container">
+
+            <div class="contact-info">
+
+                <h2>Let's Talk</h2>
+
+                <p>
+                    I am always interested in learning, sharing ideas,
+                    and connecting with people who enjoy technology
+                    and creativity.
+                </p>
+
+                <div class="contact-detail">
+                    <h3>Email</h3>
+                    <p>Your email address</p>
+                </div>
+
+                <div class="contact-detail">
+                    <h3>Location</h3>
+                    <p>Addis Ababa, Ethiopia</p>
+                </div>
+
+            </div>
+
+            <form class="contact-form"
+                id="contact-form"
+                action="https://api.web3forms.com/submit"
+                method="POST"
+                novalidate>
+
+                <input type="hidden" name="access_key"
+                    value="f0269825-c4c3-4b16-a581-a8f3af99093c">
+
+                <input type="hidden" name="subject"
+                    value="New Portfolio Contact Message">
+
+                <fieldset class="contact-fieldset">
+
+                    <legend>Send Me a Message</legend>
+
+                    <div class="form-group">
+                        <label for="name">Full Name</label>
+                        <input type="text" id="name" name="name"
+                            placeholder="Enter your name"
+                            autocomplete="name"
+                            minlength="2" maxlength="60" required
+                            aria-describedby="name-error">
+                        <p class="form-error" id="name-error" aria-live="polite"></p>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="email">Email Address</label>
+                        <input type="email" id="email" name="email"
+                            placeholder="Enter your email"
+                            autocomplete="email" required
+                            aria-describedby="email-error">
+                        <p class="form-error" id="email-error" aria-live="polite"></p>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message-subject">Subject</label>
+                        <input type="text" id="message-subject"
+                            name="message_subject"
+                            placeholder="What is your message about?"
+                            minlength="4" maxlength="80" required
+                            aria-describedby="subject-error">
+                        <p class="form-error" id="subject-error" aria-live="polite"></p>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="inquiry-type">Reason for Contacting</label>
+                        <select id="inquiry-type" name="inquiry_type"
+                            required aria-describedby="inquiry-error">
+                            <option value="">Choose a reason</option>
+                            <option value="General question">General question</option>
+                            <option value="Project collaboration">Project collaboration</option>
+                            <option value="Feedback">Feedback</option>
+                            <option value="Other">Other</option>
+                        </select>
+                        <p class="form-error" id="inquiry-error" aria-live="polite"></p>
+                    </div>
+
+                    <fieldset class="response-fieldset"
+                        aria-describedby="response-error">
+
+                        <legend>Would you like a reply?</legend>
+
+                        <div class="radio-options">
+
+                            <div class="radio-option">
+                                <input type="radio" id="reply-yes"
+                                    name="preferred_response"
+                                    value="Please reply by email" required>
+                                <label for="reply-yes">Yes, reply by email</label>
+                            </div>
+
+                            <div class="radio-option">
+                                <input type="radio" id="reply-no"
+                                    name="preferred_response"
+                                    value="No reply needed">
+                                <label for="reply-no">No reply needed</label>
+                            </div>
+
+                        </div>
+
+                        <p class="form-error" id="response-error" aria-live="polite"></p>
+
+                    </fieldset>
+
+                    <div class="form-group checkbox-row">
+                        <input type="checkbox" id="privacy-confirmation"
+                            name="privacy_confirmation"
+                            value="Confirmed" required
+                            aria-describedby="privacy-error">
+
+                        <label for="privacy-confirmation">
+                            I confirm that I have not included private information
+                            in this message.
+                        </label>
+
+                        <p class="form-error" id="privacy-error" aria-live="polite"></p>
+                    </div>
+
+                    <div class="form-group">
+                        <label for="message">Your Message</label>
+                        <textarea id="message" name="message"
+                            rows="6"
+                            minlength="10" maxlength="1000"
+                            placeholder="Write your message..."
+                            required
+                            aria-describedby="message-error"></textarea>
+                        <p class="form-error" id="message-error" aria-live="polite"></p>
+                    </div>
+
+                    <button type="submit" class="submit-button">
+                        Send Message
+                    </button>
+
+                    <p class="form-status" id="form-status"
+                        role="status" aria-live="polite"></p>
+
+                </fieldset>
+
+            </form>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <p>&copy; 2026 Mikiyas Asrat. All rights reserved.</p>
+
+        <p>Designed and built by Mikiyas Asrat.</p>
+
+    </footer>
+
+</body>
+
+</html>

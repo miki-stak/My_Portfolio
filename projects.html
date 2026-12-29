@@ -1,0 +1,165 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styl.css">
+    <script src="script.js" defer></script>
+
+    <title>My Projects | Mikiyas</title>
+</head>
+
+<body>
+
+    <header class="site-header">
+
+        <div class="header-container">
+
+            <a href="indexx.html" class="logo">MIKIYAS</a>
+
+            <button class="menu-toggle"
+                data-menu-toggle
+                aria-label="Open navigation menu"
+                aria-expanded="false"
+                aria-controls="primary-navigation">
+                ☰
+            </button>
+
+            <nav class="navigation" id="primary-navigation">
+
+                <ul class="navigation-list">
+                    <li><a href="indexx.html">Home</a></li>
+                    <li><a href="about.html">About</a></li>
+                    <li><a href="projects.html" aria-current="page">Projects</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+
+            </nav>
+
+            <button class="theme-toggle" data-theme-toggle
+                aria-label="Switch to dark theme">
+                ☾
+            </button>
+
+        </div>
+
+    </header>
+
+    <main class="projects-main">
+
+        <section class="projects-heading">
+
+            <p class="section-label">MY WORK</p>
+
+            <h1>My Projects</h1>
+
+            <p>
+                Here are some of the projects I have worked on
+                while learning web development and programming.
+            </p>
+
+        </section>
+
+        <div class="project-filters">
+
+            <button class="filter-button active" data-filter="all">All</button>
+            <button class="filter-button" data-filter="html">HTML</button>
+            <button class="filter-button" data-filter="css">CSS</button>
+            <button class="filter-button" data-filter="javascript">JavaScript</button>
+
+        </div>
+
+        <section class="projects-grid">
+
+            <article class="project-card" data-category="html css javascript">
+
+                <div class="project-number">01</div>
+
+                <div class="project-content">
+
+                    <h2>Personal Portfolio Website</h2>
+
+                    <p>
+                        A personal website created to introduce myself,
+                        share my interests, and showcase my learning
+                        journey in technology and web development.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <article class="project-card" data-category="html css">
+
+                <div class="project-number">02</div>
+
+                <div class="project-content">
+
+                    <h2>University Website</h2>
+
+                    <p>
+                        A university website practice project designed
+                        to present university information, courses,
+                        and other important details using HTML and CSS.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>Tables</span>
+                    </div>
+
+                </div>
+
+            </article>
+
+            <article class="project-card" data-category="html css">
+
+                <div class="project-number">03</div>
+
+                <div class="project-content">
+
+                    <h2>Responsive Car Cards</h2>
+
+                    <p>
+                        A responsive layout project featuring three
+                        different car categories. It uses CSS to
+                        organize the cards across different screen sizes.
+                    </p>
+
+                    <div class="project-tags">
+                        <span>HTML</span>
+                        <span>CSS Grid</span>
+                        <span>Responsive Design</span>
+                    </div>
+
+                    <p class="project-status">In progress</p>
+
+                </div>
+
+            </article>
+
+        </section>
+
+    </main>
+
+    <footer class="site-footer">
+
+        <p>&copy; 2026 Mikiyas Asrat. All rights reserved.</p>
+
+        <p>Designed and built by Mikiyas Asrat.</p>
+
+    </footer>
+
+    
+</body>
+
+</html>
